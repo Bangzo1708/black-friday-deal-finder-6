@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-inner">
+    <div>
+      <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY 2026</p>
+      <h1>Bargain Beacon</h1>
+      <p class="tagline">Every deal checked by hand on 28 Nov 2026, with its source named and an
+      honest verdict on whether it is really a deal.</p>
+    </div>
+    <dl class="stats">
+      <div><dt>Deals</dt><dd id="stat-deals">&ndash;</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">&ndash;</dd></div>
+      <div><dt>New lows</dt><dd id="stat-newlow">&ndash;</dd></div>
+      <div><dt>You save</dt><dd id="stat-saved">&ndash;</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section class="toolbar" aria-label="Find a deal">
+  <label class="search-box">Search
+    <input id="search" type="search" placeholder="Try &ldquo;airpods&rdquo;, &ldquo;tv&rdquo;, &ldquo;vacuum&rdquo;&hellip;" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="cat-filter"><option value="all">All categories</option></select>
+  </label>
+  <label>Store
+    <select id="store-filter"><option value="all">All stores</option></select>
+  </label>
+  <label>Min. discount
+    <select id="min-discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% or more</option>
+      <option value="40">40% or more</option>
+      <option value="50">50% or more</option>
+    </select>
+  </label>
+  <label>Sort by
+    <select id="sort">
+      <option value="best">Best first</option>
+      <option value="discount">Biggest discount</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select>
+  </label>
+</section>
+
+<p id="deal-count" class="deal-count" aria-live="polite"></p>
+<p id="no-results" class="no-results" hidden>No deals match that search. Try a different word or clear a filter.</p>
+<main id="deal-grid" class="deal-grid"></main>
+<noscript><p class="no-results">Bargain Beacon lists its deals with JavaScript: please enable it to browse the 25 checked deals.</p></noscript>
+
+<section id="compare-section" class="compare" aria-label="Same product, compared">
+  <h2>Same product, compared across stores</h2>
+  <p>Before you pay, check the same product elsewhere. The cheapest store wins each row.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Product</th><th>Store</th><th>Price</th><th>Verdict</th></tr></thead>
+    <tbody id="compare-body"></tbody>
+  </table>
+  </div>
+</section>
+
+<section id="how-section" class="how" aria-label="How we check a deal">
+  <h2>How we check a deal</h2>
+  <ul class="signal-key">
+    <li><strong class="sig-new-low">NEW LOW</strong> &mdash; the lowest price our source has ever tracked for it.</li>
+    <li><strong class="sig-strong">STRONG PRICE</strong> &mdash; a deep cut at or below the usual sale price.</li>
+    <li><strong class="sig-routine">ROUTINE SALE</strong> &mdash; a real cut, but small or often repeated.</li>
+    <li><strong class="sig-inflated">CHECK THE ANCHOR</strong> &mdash; the &ldquo;was&rdquo; price is a boutique list price; the saving is overstated.</li>
+  </ul>
+  <p>Each card names its source and the day it was checked. A discount is always computed from the two
+  prices shown, so the maths adds up. Nothing here is a guess: if no store or deals source showed a
+  price, the product is not listed. Most sales end 29&ndash;30 Nov 2026.</p>
+</section>
+
+<footer>
+  <p>Bargain Beacon &middot; an independent deal finder, not affiliated with any store named here.
+  Prices were checked 28 Nov 2026 and can change.</p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="filters.js"></script>
+<script src="cards.js"></script>
+<script src="compare.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
